@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "19556997205",
+    "project_id": "skill-exchange-48c40",
+    "storage_bucket": "skill-exchange-48c40.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:19556997205:android:e3d4d3c090590099215cdc",
+        "android_client_info": {
+          "package_name": "com.example.skillexchange"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtR4za46M55G3UNDzmPnaA9oDcvgW1PSc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
