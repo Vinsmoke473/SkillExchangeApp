@@ -36,7 +36,7 @@ fun SkillExchangeApp() {
     val skillBoardViewModel: SkillBoardViewModel = viewModel()
     val profileViewModel: ProfileViewModel = viewModel()
     
-    val geminiService = remember { GeminiService("AIzaSyDGfE0u5POMplum8R9iHZpI49jsI9skFaU") }
+    val geminiService = remember { GeminiService("YOUR_GEMINI_API_KEY") // TODO: supply your own key; never commit a real one }
     val aiViewModel = remember { AIViewModel(geminiService) }
 
     val currentUserState = authViewModel.user.collectAsState()
